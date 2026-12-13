@@ -6,8 +6,8 @@ A collection of real-time procedural ASCII animations built with **Python**, **N
 
 | Script | Style | Description |
 | --- | --- | --- |
-| `christmas_tree.py` | 3D ASCII Point Cloud | Rotating 3D Christmas tree with snow disc, spiral garland, gift boxes, glossy ornaments, twinkling fairy lights, and falling snow. |
-| `snow_couple.py` | 2D ASCII Animation | Animated snowman & snowgirl under an aurora sky with shooting stars, fireworks, snow impact bursts, and a glowing heart. |
+| `christmas_tree.py` | 3D ASCII Point Cloud | Rotating 3D Christmas tree with snow disc, spiral garland, gifts, ornaments, twinkling fairy lights, and falling snow. |
+| `snow_couple.py` | 2D ASCII Animation | Animated snowman & snowgirl under an aurora sky with shooting stars, ASCII fireworks, snow impact bursts, and a glowing heart. |
 
 ## Prerequisites
 
