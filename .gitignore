@@ -1,0 +1,19 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local-only music assets, audio launcher & work-in-progress scenes
+music/
+play_with_music.py
+lakeside_seasons.py
+house_four_seasons.py
+image_578ec5.jpg
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
